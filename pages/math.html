@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="大学受験数学の無料教材。数学IA・IIB・IIICの問題集・解説を無料ダウンロード。共通テスト・二次試験対策。">
+  <title>数学 教材一覧 | 受験ラボ</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="header">
+  <div class="header__inner">
+    <a href="../index.html" class="header__logo">
+      <span class="header__logo-icon">📚</span>
+      受験<span>ラボ</span>
+    </a>
+    <button class="header__menu-toggle" id="menuToggle" aria-label="メニュー">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="nav">
+      <a href="../index.html" class="nav__link">トップ</a>
+      <a href="../subjects.html" class="nav__link active">科目一覧</a>
+      <a href="../materials.html" class="nav__link">教材を探す</a>
+      <a href="../about.html" class="nav__link">サイトについて</a>
+      <a href="../juku.html" class="nav__link nav__cta">🎓 無料体験</a>
+    </nav>
+  </div>
+</header>
+
+<div class="ad-bar">
+  <div class="ad-slot ad-slot--leaderboard">広告エリア (728×90)</div>
+</div>
+
+<!-- ページヒーロー -->
+<div class="page-hero" style="background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);">
+  <div class="page-hero__inner">
+    <div class="breadcrumb">
+      <a href="../index.html">トップ</a>
+      <span class="breadcrumb__sep">›</span>
+      <a href="../subjects.html">科目一覧</a>
+      <span class="breadcrumb__sep">›</span>
+      <span>数学</span>
+    </div>
+    <h1 class="page-hero__title">➗ 数学 教材一覧</h1>
+    <p class="page-hero__desc">数学IA・IIB・IIICの問題集・解説・まとめを128本掲載。共通テストから難関大二次試験まで対応。</p>
+  </div>
+</div>
+
+<section class="section">
+  <div class="container">
+
+    <div class="materials-tabs">
+      <button class="tab-btn active" data-filter="all">すべて</button>
+      <button class="tab-btn" data-filter="1a">数学IA</button>
+      <button class="tab-btn" data-filter="2b">数学IIB</button>
+      <button class="tab-btn" data-filter="3c">数学IIIC</button>
+      <button class="tab-btn" data-filter="basic">基礎</button>
+      <button class="tab-btn" data-filter="standard">標準</button>
+      <button class="tab-btn" data-filter="hard">応用</button>
+    </div>
+
+    <div class="materials-grid">
+      <div class="material-list">
+
+        <!-- 数学IA -->
+        <div style="font-weight:700; color:var(--primary); font-size:1.1rem; padding:8px 0; border-bottom:2px solid var(--border); margin-bottom:8px;" id="quadratic">
+          📘 数学IA
+        </div>
+
+        <a href="#" class="material-card" data-filter="1a basic" onclick="handleDownload(event, 'math_ia_01')">
+          <div class="material-card__icon material-card__icon--math">➗</div>
+          <div class="material-card__body">
+            <div class="material-card__title">二次関数の完全マスター｜基礎から応用まで全50問</div>
+            <div class="material-card__meta">
+              <span class="tag tag--subject">数学IA</span>
+              <span class="tag tag--level tag--level-easy">基礎</span>
+            </div>
+          </div>
+          <span class="material-card__download">📥 PDF</span>
+        </a>
+
+        <a href="#" class="material-card" data-filter="1a standard" onclick="handleDownload(event, 'math_ia_02')">
+          <div class="material-card__icon material-card__icon--math">➗</div>
+          <div class="material-card__body">
+            <div class="material-card__title">場合の数と確率｜頻出パターン30問＋解説</div>
+            <div class="material-card__meta">
+              <span class="tag tag--subject">数学IA</span>
+              <span class="tag tag--level">標準</span>
+            </div>
+          </div>
+          <span class="material-card__download">📥 PDF</span>
+        </a>
+
+        <a href="#" class="material-card" data-filter="1a hard" onclick="handleDownload(event, 'math_ia_03')">
+          <div class="material-card__icon material-card__icon--math">➗</div>
+          <div class="material-card__body">
+            <div class="material-card__title">整数の性質｜難関大頻出問題20選＋詳解</div>
+            <div class="material-card__meta">
+              <span class="tag tag--subject">数学IA</span>
+              <span class="tag tag--level tag--level-hard">応用</span>
+            </div>
+          </div>
+          <span class="material-card__download">📥 PDF</span>
+        </a>
+
+        <a href="#" class="material-card" data-filter="1a basic" onclick="handleDownload(event, 'math_ia_04')">
+          <div class="material-card__icon material-card__icon--math">➗</div>
+          <div class="material-card__body">
+            <div class="material-card__title">図形と計量（三角比）｜共通テスト対策 基礎問題集</div>
+            <div class="material-card__meta">
+              <span class="tag tag--subject">数学IA</span>
+              <span class="tag tag--level tag--level-easy">基礎</span>
+              <span class="tag tag--new">NEW</span>
+            </div>
+          </div>
+          <span class="material-card__download">📥 PDF</span>
+        </a>
+
+        <!-- 数学IIB -->
+        <div style="font-weight:700; color:var(--primary); font-size:1.1rem; padding:8px 0; border-bottom:2px solid var(--border); margin:24px 0 8px;" id="calculus">
+          📗 数学IIB
+        </div>
+
+        <a href="#" class="material-card" data-filter="2b hard" onclick="handleDownload(event, 'math_2b_01')">
+          <div class="material-card__icon material-card__icon--math">➗</div>
+          <div class="material-card__body">
+            <div class="material-card__title">微分・積分 頻出パターン問題集｜解法の鉄則40選</div>
+            <div class="material-card__meta">
+              <span class="tag tag--subject">数学IIB</span>
+              <span class="tag tag--level tag--level-hard">応用</span>
+            </div>
+          </div>
+          <span class="material-card__download">📥 PDF</span>
+        </a>
+
+        <a href="#" class="material-card" data-filter="2b standard" onclick="handleDownload(event, 'math_2b_02')">
+          <div class="material-card__icon material-card__icon--math">➗</div>
+          <div class="material-card__body">
+            <div class="material-card__title">数列（等差・等比・漸化式）完全攻略 問題集</div>
+            <div class="material-card__meta">
+              <span class="tag tag--subject">数学IIB</span>
+              <span class="tag tag--level">標準</span>
+            </div>
+          </div>
+          <span class="material-card__download">📥 PDF</span>
+        </a>
+
+        <a href="#" class="material-card" data-filter="2b standard" onclick="handleDownload(event, 'math_2b_03')">
+          <div class="material-card__icon material-card__icon--math">➗</div>
+          <div class="material-card__body">
+            <div class="material-card__title">ベクトル 基礎〜標準問題集｜平面・空間ベクトル</div>
+            <div class="material-card__meta">
+              <span class="tag tag--subject">数学IIB</span>
+              <span class="tag tag--level">標準</span>
+              <span class="tag tag--new">NEW</span>
+            </div>
+          </div>
+          <span class="material-card__download">📥 PDF</span>
+        </a>
+
+        <a href="#" class="material-card" data-filter="2b basic" onclick="handleDownload(event, 'math_2b_04')">
+          <div class="material-card__icon material-card__icon--math">➗</div>
+          <div class="material-card__body">
+            <div class="material-card__title">三角関数・指数対数関数 まとめ＋基本問題</div>
+            <div class="material-card__meta">
+              <span class="tag tag--subject">数学IIB</span>
+              <span class="tag tag--level tag--level-easy">基礎</span>
+            </div>
+          </div>
+          <span class="material-card__download">📥 PDF</span>
+        </a>
+
+        <!-- 数学IIIC -->
+        <div style="font-weight:700; color:var(--primary); font-size:1.1rem; padding:8px 0; border-bottom:2px solid var(--border); margin:24px 0 8px;">
+          📕 数学IIIC
+        </div>
+
+        <a href="#" class="material-card" data-filter="3c hard" onclick="handleDownload(event, 'math_3c_01')">
+          <div class="material-card__icon material-card__icon--math">➗</div>
+          <div class="material-card__body">
+            <div class="material-card__title">複素数平面・極形式 難関大頻出問題30選</div>
+            <div class="material-card__meta">
+              <span class="tag tag--subject">数学IIIC</span>
+              <span class="tag tag--level tag--level-hard">応用</span>
+            </div>
+          </div>
+          <span class="material-card__download">📥 PDF</span>
+        </a>
+
+        <a href="#" class="material-card" data-filter="3c standard" onclick="handleDownload(event, 'math_3c_02')">
+          <div class="material-card__icon material-card__icon--math">➗</div>
+          <div class="material-card__body">
+            <div class="material-card__title">極限・連続 標準問題集｜数列・関数の極限</div>
+            <div class="material-card__meta">
+              <span class="tag tag--subject">数学IIIC</span>
+              <span class="tag tag--level">標準</span>
+            </div>
+          </div>
+          <span class="material-card__download">📥 PDF</span>
+        </a>
+
+        <!-- 共通テスト対策 -->
+        <div style="font-weight:700; color:var(--primary); font-size:1.1rem; padding:8px 0; border-bottom:2px solid var(--border); margin:24px 0 8px;">
+          📋 共通テスト対策
+        </div>
+
+        <a href="#" class="material-card" data-filter="1a 2b standard" onclick="handleDownload(event, 'math_common_01')">
+          <div class="material-card__icon material-card__icon--math">➗</div>
+          <div class="material-card__body">
+            <div class="material-card__title">共通テスト 数学IA 実戦模試 vol.1（解答解説付）</div>
+            <div class="material-card__meta">
+              <span class="tag tag--subject">共通テスト</span>
+              <span class="tag tag--level">標準</span>
+              <span class="tag tag--new">NEW</span>
+            </div>
+          </div>
+          <span class="material-card__download">📥 PDF</span>
+        </a>
+
+        <a href="#" class="material-card" data-filter="1a 2b standard" onclick="handleDownload(event, 'math_common_02')">
+          <div class="material-card__icon material-card__icon--math">➗</div>
+          <div class="material-card__body">
+            <div class="material-card__title">共通テスト 数学IIB 実戦模試 vol.1（解答解説付）</div>
+            <div class="material-card__meta">
+              <span class="tag tag--subject">共通テスト</span>
+              <span class="tag tag--level">標準</span>
+            </div>
+          </div>
+          <span class="material-card__download">📥 PDF</span>
+        </a>
+
+      </div>
+
+      <!-- サイドバー -->
+      <aside class="sidebar">
+        <div class="ad-slot ad-slot--banner">広告エリア (336×250)</div>
+
+        <!-- 数学カテゴリ -->
+        <div class="sidebar-widget">
+          <div class="sidebar-widget__title">📂 カテゴリ</div>
+          <ul class="footer__links" style="gap:12px; list-style:none;">
+            <li><a href="#" style="color:var(--primary-light);">📘 数学IA (48本)</a></li>
+            <li><a href="#" style="color:var(--primary-light);">📗 数学IIB (52本)</a></li>
+            <li><a href="#" style="color:var(--primary-light);">📕 数学IIIC (18本)</a></li>
+            <li><a href="#" style="color:var(--primary-light);">📋 共通テスト対策 (10本)</a></li>
+          </ul>
+        </div>
+
+        <!-- レベル -->
+        <div class="sidebar-widget">
+          <div class="sidebar-widget__title">🎯 難易度別</div>
+          <ul class="footer__links" style="gap:12px; list-style:none;">
+            <li><a href="#" style="color:#065f46;">🟢 基礎 (45本)</a></li>
+            <li><a href="#" style="color:#92400e;">🟡 標準 (55本)</a></li>
+            <li><a href="#" style="color:#991b1b;">🔴 応用 (28本)</a></li>
+          </ul>
+        </div>
+
+        <!-- 塾CTA -->
+        <div class="sidebar-widget" style="background: linear-gradient(135deg, var(--primary) 0%, #2755a0 100%); color:#fff; border: none;">
+          <div style="text-align:center;">
+            <div style="font-size:2rem; margin-bottom:8px;">🎓</div>
+            <div style="font-weight:700; font-size:1rem; margin-bottom:8px;">数学が苦手な人へ</div>
+            <div style="font-size:0.85rem; opacity:0.85; margin-bottom:16px;">プロ講師の個別指導で、苦手を得意に変えよう。</div>
+            <a href="../juku.html" class="btn btn--primary" style="width:100%; justify-content:center; font-size:0.9rem;">無料体験を申し込む →</a>
+          </div>
+        </div>
+
+        <div class="ad-slot ad-slot--banner">広告エリア (336×250)</div>
+      </aside>
+    </div>
+
+    <div class="ad-slot ad-slot--inline">広告エリア (レスポンシブ)</div>
+  </div>
+</section>
+
+<section class="juku-cta">
+  <div class="container">
+    <span class="juku-cta__badge">🎓 数学専門指導</span>
+    <h2 class="juku-cta__title">数学の点数が上がらない...<br>そんなあなたに個別指導</h2>
+    <p class="juku-cta__desc">苦手なところを徹底分析して、あなただけのカリキュラムを作成。</p>
+    <a href="../juku.html" class="btn btn--primary btn--lg">無料体験授業を申し込む →</a>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer__grid">
+    <div>
+      <a href="../index.html" class="footer__logo">📚 受験<span>ラボ</span></a>
+      <p class="footer__desc">高校生のための大学受験対策サイト。全科目の問題集・解説を無料公開。</p>
+    </div>
+    <div>
+      <div class="footer__col-title">科目</div>
+      <ul class="footer__links">
+        <li><a href="math.html">数学</a></li>
+        <li><a href="english.html">英語</a></li>
+        <li><a href="japanese.html">国語</a></li>
+        <li><a href="physics.html">物理</a></li>
+        <li><a href="chemistry.html">化学</a></li>
+        <li><a href="biology.html">生物</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer__col-title">コンテンツ</div>
+      <ul class="footer__links">
+        <li><a href="../materials.html">教材一覧</a></li>
+        <li><a href="../column.html">受験コラム</a></li>
+        <li><a href="../ranking.html">ランキング</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer__col-title">サービス</div>
+      <ul class="footer__links">
+        <li><a href="../juku.html">🎓 無料体験授業</a></li>
+        <li><a href="../about.html">サイトについて</a></li>
+        <li><a href="../contact.html">お問い合わせ</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <span>© 2025 受験ラボ. All rights reserved.</span>
+    <div class="footer__bottom-links">
+      <a href="../privacy.html">プライバシーポリシー</a>
+      <a href="../terms.html">利用規約</a>
+    </div>
+  </div>
+</footer>
+
+<button class="scroll-top" id="scrollTop" aria-label="ページトップへ">↑</button>
+<script src="../js/main.js"></script>
+</body>
+</html>
